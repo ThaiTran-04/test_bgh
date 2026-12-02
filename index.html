@@ -173,26 +173,44 @@
         }
 
         @media (max-width: 600px) {
-            .leadership-card--left {
-                padding-left: 20%;
+            body {
+                width: 1920px;
+                zoom: calc(100vw / 1920px);
             }
 
-            .leadership-card--left .leadership-portrait {
-                left: 3%;
-                width: clamp(90px, 30%, 180px);
+            .hero-caption-title {
+                font-size: 60px;
             }
 
-            .leadership-card--right .leadership-portrait {
-                right: -1%;
-                width: clamp(90px, 30%, 180px);
+            .hero-caption-subtitle {
+                font-size: 40px;
+            }
+
+            .leadership-section {
+                gap: 115px;
+                padding: 72px 2%;
+            }
+
+            .leadership-card-content {
+                padding: 20px 32px;
             }
 
             .leadership-card--left .leadership-card-content {
-                padding-left: 10%;
+                padding-left: 53px;
+                padding-right: 3%;
             }
 
             .leadership-card--right .leadership-card-content {
-                padding-right: 10%;
+                padding-right: 53px;
+            }
+
+            .leadership-name {
+                font-size: 23px;
+            }
+
+            .leadership-role,
+            .leadership-quote {
+                font-size: 19px;
             }
         }
 
