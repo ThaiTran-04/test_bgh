@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Trang mới</title>
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&display=swap");
+
+        :root {
+            --brand-red: #db1f32;
+            --brand-black: #333333;
+        }
+
+        html,
+        body {
+            min-height: 100%;
+            margin: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #fffdf5;
+            background-image: url("./images/ELEMENT NỀN-02.png");
+            background-position: center top;
+            background-repeat: repeat-y;
+            background-size: 100% auto;
+        }
+
+        .hero-photo {
+            position: relative;
+        }
+
+        .hero-photo::after {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            left: 0;
+            z-index: 1;
+            height: 24%;
+            background: linear-gradient(to bottom, transparent 0%, rgba(219, 31, 50, 0.9) 55%, var(--brand-red) 100%);
+            content: "";
+            pointer-events: none;
+        }
+
+        .hero-image {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .hero-caption {
+            position: relative;
+            z-index: 2;
+            margin-top: -32px;
+            padding: 0 8.5% 8px;
+            background: var(--brand-red);
+            color: #ffffff;
+        }
+
+        .hero-caption-copy {
+            position: relative;
+            margin-bottom: -50px;
+            transform: translateY(-70px);
+        }
+
+        .hero-caption-title {
+            margin: 0 0 6px;
+            font-size: clamp(32px, 4.4vw, 60px);
+            font-weight: 800;
+            line-height: 1.1;
+        }
+
+        .hero-caption-subtitle {
+            margin: 0;
+            font-size: clamp(22px, 3.4vw, 40px);
+            font-weight: 300;
+            line-height: 1.2;
+        }
+
+        .leadership-section {
+            display: grid;
+            gap: clamp(36px, 6vw, 72px);
+            padding: clamp(40px, 6vw, 72px) 2%;
+            font-family: "Montserrat", sans-serif;
+        }
+
+        .leadership-card {
+            position: relative;
+            display: flex;
+            align-items: center;
+            min-width: 0;
+        }
+
+        .leadership-card--left {
+            padding-left: 16.3%;
+        }
+
+        .leadership-card--right {
+            padding-right: 16%;
+        }
+
+        .leadership-portrait {
+            position: absolute;
+            top: 40%;
+            z-index: 1;
+            width: clamp(76px, 32%, 360px);
+            height: auto;
+            transform: translateY(-50%);
+        }
+
+        .leadership-card--left .leadership-portrait {
+            left: 1%;
+        }
+
+        .leadership-card--right .leadership-portrait {
+            right: 4%;
+        }
+
+        .leadership-card-content {
+            display: flex;
+            min-height: 126px;
+            flex: 1;
+            flex-direction: column;
+            justify-content: center;
+            gap: 20px;
+            padding: clamp(14px, 1.7vw, 20px) clamp(16px, 2.5vw, 32px);
+            background: var(--brand-red);
+            color: #ffffff;
+        }
+
+        .leadership-card--left .leadership-card-content {
+            margin-right: 11%;
+            padding-left: clamp(0px, calc(322px - 14vw), 16%);
+            padding-right: 3%;
+        }
+
+        .leadership-card--right .leadership-card-content {
+            margin-right: 5.5%;
+            margin-left: 6.75%;
+            padding-right: clamp(0px, calc(322px - 14vw), 16%);
+            text-align: right;
+        }
+
+        .leadership-name,
+        .leadership-role,
+        .leadership-quote {
+            margin: 0;
+        }
+
+        .leadership-name {
+            font-size: clamp(15px, 1.85vw, 23px);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .leadership-role {
+            font-size: clamp(13px, 1.55vw, 19px);
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .leadership-quote {
+            font-size: clamp(13px, 1.55vw, 19px);
+            font-style: italic;
+            font-weight: 300;
+            line-height: 1.35;
+            text-align: justify;
+        }
+
+        .leadership-card--right .leadership-quote {
+            text-align-last: right;
+        }
+
+        @media (max-width: 600px) {
+            .leadership-card--left {
+                padding-left: 20%;
+            }
+
+            .leadership-card--left .leadership-portrait {
+                left: 3%;
+                width: clamp(90px, 30%, 180px);
+            }
+
+            .leadership-card--right .leadership-portrait {
+                right: -1%;
+                width: clamp(90px, 30%, 180px);
+            }
+
+            .leadership-card--left .leadership-card-content {
+                padding-left: 10%;
+            }
+
+            .leadership-card--right .leadership-card-content {
+                padding-right: 10%;
+            }
+        }
+
+        @media (min-width: 1200px) {
+            .leadership-section {
+                gap: clamp(108px, 6vw, 120px);
+            }
+        }
+    </style>
+</head>
+<body>
+    <main>
+        <div class="hero-photo">
+            <img class="hero-image" src="./images/1. BÌA.png" alt="Tập thể Ban Giám hiệu Trường Cao đẳng Văn Lang Sài Gòn">
+        </div>
+        <section class="hero-caption" aria-labelledby="hero-caption-title">
+            <div class="hero-caption-copy">
+                <h1 class="hero-caption-title" id="hero-caption-title">BAN GIÁM HIỆU</h1>
+                <p class="hero-caption-subtitle">TRƯỜNG CAO ĐẲNG VĂN LANG SÀI GÒN</p>
+            </div>
+        </section>
+    </main>
+    <section class="leadership-section" aria-label="Ban giám hiệu">
+        <article class="leadership-card leadership-card--left">
+            <img class="leadership-portrait" src="./images/BAN GIÁM HIỆU-02.png" alt="Thạc sĩ Trương Văn Hùng">
+            <div class="leadership-card-content">
+                <header>
+                    <h2 class="leadership-name">ThS. TRƯƠNG VĂN HÙNG</h2>
+                    <p class="leadership-role">Hiệu trưởng</p>
+                </header>
+                <p class="leadership-quote">“Tại VLSC, chúng tôi tin rằng mọi thành công đều bắt đầu từ sự Nỗ lực - Nỗ lực - Và nỗ lực! Chúng tôi cam kết kiến tạo một không gian học tập ứng dụng thực tiễn để bạn rèn luyện bản lĩnh, nuôi dưỡng niềm tin và luôn hướng về phía trước như những đóa hướng dương đón ánh mặt trời. Hãy bắt đầu hành trình tương lai tại VLSC với một tinh thần chủ động và sẵn sàng chinh phục!”</p>
+            </div>
+        </article>
+        <article class="leadership-card leadership-card--right">
+            <img class="leadership-portrait" src="./images/BAN GIÁM HIỆU-03.png" alt="Tiến sĩ Trần Thanh Nhàn">
+            <div class="leadership-card-content">
+                <header>
+                    <h2 class="leadership-name">TS. TRẦN THANH NHÀN</h2>
+                    <p class="leadership-role">Phó hiệu trưởng</p>
+                </header>
+                <p class="leadership-quote">“Sức sống và uy tín của VLSC được minh chứng bằng niềm tin trọn vẹn từ các bậc phụ huynh và sự phát triển toàn diện của người học. Chúng tôi không ngừng nâng cao chất lượng đào tạo để tiếp tục là điểm tựa vững chắc cho hành trình chinh phục tương lai của bạn.”</p>
+            </div>
+        </article>
+    </section>
+</body>
+</html>
